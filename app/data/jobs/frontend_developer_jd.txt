@@ -1,0 +1,6 @@
+Frontend Developer
+Responsibilities:
+- Build responsive user interfaces
+- Collaborate with designers and backend engineers
+- Optimize applications for performance
+Required skills: JavaScript, React, HTML, CSS

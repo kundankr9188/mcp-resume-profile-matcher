@@ -1,0 +1,3 @@
+Alex Lee
+Skills: TypeScript, Vue, Node.js
+Experience: 2 years full-stack development

@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "method": "batch_process",
+  "params": {
+    "files": [
+      "resume1.txt",
+      "resume2.txt",
+      "resume3.txt"
+    ]
+  }
+}
